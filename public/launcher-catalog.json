@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T22:00:00Z",
+  "mirrors": [
+    {
+      "id": "ru",
+      "name": "РФ / СНГ (Cloud.ru)",
+      "region": "RU / CIS",
+      "baseUrl": "https://parhelio-dl.s3.cloud.ru",
+      "pingPath": "/ping.txt"
+    },
+    {
+      "id": "global",
+      "name": "Мир (Cloudflare R2)",
+      "region": "Global CDN",
+      "baseUrl": "https://dl.parhelio.ru",
+      "pingPath": "/ping.txt"
+    }
+  ],
+  "donations": [
+    { "label": "ЮMoney", "url": "https://yoomoney.ru/to/4100119696403242" },
+    { "label": "Boosty", "url": "https://boosty.to/parhelios/donate" }
+  ],
+  "games": [
+    {
+      "id": "minecraft-wiiu",
+      "slug": "minecraft",
+      "title": "Minecraft: Wii U Edition",
+      "subtitle": "DualScreen Co-op · RedHills C++ · 1080p AMD CAS",
+      "version": "Update v688",
+      "titleId": "00050000101D7500",
+      "status": "ready",
+      "statusLabel": "Готов к установке",
+      "accentHex": "#34D399",
+      "coverUrl": "https://parhelio.ru/media/art/minecraft-cover.webp",
+      "summary": "Два независимых экрана (TV 1080p CAS + GamePad 480p), масштабированный тач-UI и раздельный звук AX на Core 2.",
+      "packages": []
+    },
+    {
+      "id": "buckshot-roulette",
+      "slug": "buckshot",
+      "title": "Buckshot Roulette",
+      "subtitle": "Build 127 (v55) · Нативный C++20/GX2 + локальный 1v1",
+      "version": "Build 127 v55",
+      "titleId": "000500001337B001",
+      "status": "ready",
+      "statusLabel": "Готов к установке",
+      "accentHex": "#F87171",
+      "coverUrl": "https://parhelio.ru/media/art/buckshot-cover.webp",
+      "summary": "Нативный C++20/WUT рантайм, 28 шейдеров GX2, 720p→1080p AMD CAS, звук AX IMA-ADPCM, локальный 1v1, вибрация VPAD/WPAD и динамик Wii Remote.",
+      "packages": []
+    },
+    {
+      "id": "slime-rancher",
+      "slug": "slime",
+      "title": "Slime Rancher",
+      "subtitle": "v45 · HD + GamePad Map",
+      "version": "v45",
+      "titleId": "0005000021000002",
+      "status": "ready",
+      "statusLabel": "Готов к установке",
+      "accentHex": "#C026D3",
+      "coverUrl": "https://parhelio.ru/media/art/slime-cover.webp",
+      "summary": "Порт Slime Rancher для Wii U в высоком разрешении с живой интерактивной картой на экране GamePad.",
+      "packages": []
+    },
+    {
+      "id": "animal-crossing-nh",
+      "slug": "acnh",
+      "title": "Animal Crossing: New Horizons",
+      "subtitle": "Switch v1.0.0 → Wii U · PowerPC32 / GX2",
+      "version": "Wave W.10.4-safe",
+      "titleId": "0005000021AC0001",
+      "status": "ready",
+      "statusLabel": "Готов к установке",
+      "accentHex": "#1BB59B",
+      "coverUrl": "https://parhelio.ru/media/art/acnh-cover.webp",
+      "summary": "Все сцены работают на Wii U (18.7–21.8 FPS, 37 мин без вылетов): 13 модулей Cafe OS, 3-ядерный SMP, 2 278 C HLE, 7 459 шейдеров GX2 с FXAA 3.11 и 3 пакета WRFX v2.",
+      "packages": [],
+      "builder": {
+        "engine": "acnh-wiiu-v1",
+        "titleId": "0005000021AC0001",
+        "wupFolderName": "ACNH_WiiU_WUP_NoLog",
+        "runtimeVersion": "W.10.4-safe-nolog",
+        "expectedMainSha256": "f8d248109ff72999b4600ae3749f8c7397fb960f7ad3ab8dee3018ae9e14e900",
+        "expectedSdkSha256": "31ce67e8701584ba812dceeae9b590d7a6ad642bcb5aa74d2fe3ea5c5474250d",
+        "kitManifestFileName": "acnh-builder-kit-manifest.json",
+        "requiredFreeBytes": 16106127360,
+        "acceptedInputs": ["xci", "nsp", "nsz", "xcz", "nca", "folder", "zip", "7z"]
+      }
+    }
+  ]
+}
