@@ -149,7 +149,7 @@ jobs:
       matrix:
         builder: ${{ fromJSON(needs.prepare.outputs.builders) }}
         platform:
-          - os: macos-14
+          - os: macos-latest
             os_label: macOS ARM64
             target: aarch64-apple-darwin
             bundles: app
