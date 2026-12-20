@@ -12,17 +12,17 @@ Standalone, cross-platform **Bring-Your-Own-Assets (BYOA)** desktop applications
 
 Each game has its own dedicated lightweight desktop GUI (**macOS Apple Silicon `.dmg`**, **Windows x64 `.exe`**, **Linux x64 `.AppImage` & `.deb`**) and zero-dependency headless CLI binary:
 
-| Builder | GUI Package Prefix | CLI Binary | Accepted Source Copy (BYOA) | Output Formats | Wii U Key Required? | Port Source Code |
+| Builder | GUI Package Prefix | CLI Binary | Accepted Source Copy (BYOA) | Output Formats | Wii U Key Required? | Port Source Code & Gameplay |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ACNH Wii U Builder** | `ACNH-WiiU-Builder` | `acnh-wiiu-builder` | Legal Nintendo Switch v1.0.0 dump (`NSP` / `XCI` / `NSZ` / `XCZ` / `NCA` / folder / `.zip` / `.7z`) | WUP Installer folder or unpacked folder | Optional (`otp.bin` for WUP; none for unpacked) | [acnh-wiiu-recomp](https://github.com/Nikita56792/acnh-wiiu-recomp) |
+| **ACNH Wii U Builder** | `ACNH-WiiU-Builder` | `acnh-wiiu-builder` | Legal Nintendo Switch v1.0.0 dump (`NSP` / `XCI` / `NSZ` / `XCZ` / `NCA` / folder / `.zip` / `.7z`) | WUP Installer folder or unpacked folder | Optional (`otp.bin` for WUP; none for unpacked) | [acnh-wiiu-recomp](https://github.com/Nikita56792/acnh-wiiu-recomp) · [Gameplay](https://www.youtube.com/watch?v=qVywyFRl4sI) |
 | **Minecraft Wii U Builder** | `Minecraft-WiiU-Builder` | `parhelio-minecraft-builder` | Legal Wii U Base + Update v688 dump (EUR / USA / JPN — `.wua`, `.wud`/`.wux`, WUP, or unpacked folder) | `.wuhb` (Aroma), WUP Installer folder, or unpacked folder | Only if decrypting encrypted dumps / packing WUP | [minecraft-wiiu-dualscreen](https://github.com/Nikita56792/minecraft-wiiu-dualscreen) |
-| **Buckshot Roulette Wii U Builder** | `Buckshot-Roulette-WiiU-Builder` | `parhelio-buckshot-builder` | Legal PC copy (Steam / itch.io — `.pck`, macOS `.app`, game folder, `.zip`, `.7z`) | `.wuhb` (Aroma), WUP Installer folder, or unpacked folder | **No** | [buckshot-roulette-wiiu](https://github.com/Nikita56792/buckshot-roulette-wiiu) |
-| **Slime Rancher Wii U Builder** | `Slime-Rancher-WiiU-Builder` | `parhelio-slime-builder` | Legal PC copy (Steam / GOG Inno Setup `.exe` / Epic — game folder, macOS `.app`, `.zip`, `.7z`) | WUP Installer folder or unpacked folder | **No** | [slime-rancher-wiiu-port](https://github.com/Nikita56792/slime-rancher-wiiu-port) |
+| **Buckshot Roulette Wii U Builder** | `Buckshot-Roulette-WiiU-Builder` | `parhelio-buckshot-builder` | Legal PC copy (Steam / itch.io — `.pck`, macOS `.app`, game folder, `.zip`, `.7z`) | `.wuhb` (Aroma), WUP Installer folder, or unpacked folder | **No** | [buckshot-roulette-wiiu](https://github.com/Nikita56792/buckshot-roulette-wiiu) · [Gameplay](https://www.youtube.com/watch?v=1WbnEluv--U) |
+| **Slime Rancher Wii U Builder** | `Slime-Rancher-WiiU-Builder` | `parhelio-slime-builder` | Legal PC copy (Steam / GOG Inno Setup `.exe` / Epic — game folder, macOS `.app`, `.zip`, `.7z`) | WUP Installer folder or unpacked folder | **No** | [slime-rancher-wiiu-port](https://github.com/Nikita56792/slime-rancher-wiiu-port) · [Gameplay](https://www.youtube.com/watch?v=jZNtVjceTlU) |
 
 ### 1. ACNH Wii U Builder (`ACNH-WiiU-Builder` / `acnh-wiiu-builder`)
-- Builds **Animal Crossing: New Horizons** (`Wave W.10.4-safe-nolog`) locally from your own legal Nintendo Switch v1.0.0 dump (`NSP`, `XCI`, `NSZ`, `XCZ`, `NCA`, extracted folder, `.zip`, or `.7z`) into an installable **WUP** package or **unpacked** folder (`code/`, `content/`, `meta/`).
+- Builds **Animal Crossing: New Horizons** (`Wave W.10.5-safe-nolog`) locally from your own legal Nintendo Switch v1.0.0 dump (`NSP`, `XCI`, `NSZ`, `XCZ`, `NCA`, extracted folder, `.zip`, or `.7z`) into an installable **WUP** package or **unpacked** folder (`code/`, `content/`, `meta/`).
 - Supports fast `update-runtime` refreshes (~10 seconds) once the game build cache is populated, plus automatic removable Wii U SD card detection and safe eject.
-- **Port repository:** [https://github.com/Nikita56792/acnh-wiiu-recomp](https://github.com/Nikita56792/acnh-wiiu-recomp)
+- **Port repository:** [https://github.com/Nikita56792/acnh-wiiu-recomp](https://github.com/Nikita56792/acnh-wiiu-recomp) · **Gameplay video:** [YouTube](https://www.youtube.com/watch?v=qVywyFRl4sI)
 
 ### 2. Minecraft Wii U Builder (`Minecraft-WiiU-Builder` / `parhelio-minecraft-builder`)
 - Builds **Minecraft: Wii U Edition DualScreen** (TV 1080p AMD CAS + GamePad 480p independent dual-screen co-op, scaled touch UI, Core 2 AX audio) from your own legal Wii U **Base + Update v688** dump (EUR `AUMP`, USA `AUME`, or JPN `AUMJ`).
@@ -32,12 +32,12 @@ Each game has its own dedicated lightweight desktop GUI (**macOS Apple Silicon `
 ### 3. Buckshot Roulette Wii U Builder (`Buckshot-Roulette-WiiU-Builder` / `parhelio-buckshot-builder`)
 - Builds **Buckshot Roulette Wii U** (native C++20/GX2 runtime, TV + GamePad local 1v1 multiplayer, AMD CAS post-processing, AX IMA-ADPCM audio) from your own legal PC copy (Steam or itch.io — `.pck`, `.app`, folder, `.zip`, or `.7z`).
 - Outputs `.wuhb`, WUP Installer folder, or unpacked folder with **no Wii U Common Key or `otp.bin` required**.
-- **Port repository:** [https://github.com/Nikita56792/buckshot-roulette-wiiu](https://github.com/Nikita56792/buckshot-roulette-wiiu)
+- **Port repository:** [https://github.com/Nikita56792/buckshot-roulette-wiiu](https://github.com/Nikita56792/buckshot-roulette-wiiu) · **Gameplay video:** [YouTube](https://www.youtube.com/watch?v=1WbnEluv--U)
 
 ### 4. Slime Rancher Wii U Builder (`Slime-Rancher-WiiU-Builder` / `parhelio-slime-builder`)
 - Builds **Slime Rancher Wii U** (HD + live interactive GamePad map) from your own legal PC copy (Steam, GOG Inno Setup `.exe` installer, Epic, macOS `.app`, folder, `.zip`, or `.7z`).
 - Outputs an installable WUP Installer folder or unpacked folder (Cemu / Loadiine) with **no Wii U Common Key or `otp.bin` required**.
-- **Port repository:** [https://github.com/Nikita56792/slime-rancher-wiiu-port](https://github.com/Nikita56792/slime-rancher-wiiu-port)
+- **Port repository:** [https://github.com/Nikita56792/slime-rancher-wiiu-port](https://github.com/Nikita56792/slime-rancher-wiiu-port) · **Gameplay video:** [YouTube](https://www.youtube.com/watch?v=jZNtVjceTlU)
 
 ---
 
