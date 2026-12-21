@@ -8,7 +8,7 @@ Standalone, cross-platform **Bring-Your-Own-Assets (BYOA)** desktop applications
 
 ---
 
-## Standalone Builders (`v1.5.2`)
+## Standalone Builders (`v1.5.3`)
 
 Each game has its own dedicated lightweight desktop GUI (**macOS Apple Silicon `.dmg`**, **Windows x64 `.exe`**, **Linux x64 `.AppImage` & `.deb`**) and zero-dependency headless CLI binary:
 
@@ -35,9 +35,18 @@ Each game has its own dedicated lightweight desktop GUI (**macOS Apple Silicon `
 - **Port repository:** [https://github.com/Nikita56792/buckshot-roulette-wiiu](https://github.com/Nikita56792/buckshot-roulette-wiiu) · **Gameplay video:** [YouTube](https://www.youtube.com/watch?v=1WbnEluv--U)
 
 ### 4. Slime Rancher Wii U Builder (`Slime-Rancher-WiiU-Builder` / `parhelio-slime-builder`)
-- Builds **Slime Rancher Wii U** (HD + live interactive GamePad map) from your own legal PC copy (Steam, GOG Inno Setup `.exe` installer, Epic, macOS `.app`, folder, `.zip`, or `.7z`).
+- Builds **Slime Rancher Wii U** (`v46`, HD + live interactive GamePad map) from your own legal PC copy (Steam, GOG Inno Setup `.exe` installer, Epic, macOS `.app`, folder, `.zip`, or `.7z`).
 - Outputs an installable WUP Installer folder or unpacked folder (Cemu / Loadiine) with **no Wii U Common Key or `otp.bin` required**.
 - **Port repository:** [https://github.com/Nikita56792/slime-rancher-wiiu-port](https://github.com/Nikita56792/slime-rancher-wiiu-port) · **Gameplay video:** [YouTube](https://www.youtube.com/watch?v=jZNtVjceTlU)
+
+---
+
+## What's New in `v1.5.3`
+
+- **Slime Rancher Wii U `v46` Boot Reliability Update (`962,473,700 B`, SHA-256 `689e5550dec6df1a79d957f883085ed529e6e8f1d5b9f1d6e325ec7da1044c94`):**
+  - Fixed an intermittent infinite boot hang (~2 min+ freeze) after the Monomi Park logo on real Wii U hardware caused by `splashFadeInWaitTime = 0.0f` triggering `0.0f / 0.0f = NaN` in `CompanyLogoScene::Update()` State 5 when `Time.deltaTime == 0.0f` (`vSyncCount = 0`). Now uses `0.01f`.
+  - Fixed the missing "Slime Rancher" title logo on the loading screen by presenting 3 VSync-paced frames (`WaitStandaloneStartSplashFrame`) in `StandaloneStart` before synchronous `MainMenu` loading starts.
+- **Preserves all `v1.5.2` fixes & hardening:** ACNH Error `157-9999` / `meta/bootMovie.h264` validator + 8 GB SD card support (`4 GiB` / `128 MiB` overwrite floor), Minecraft DualScreen canonical WUP FST ordering + mandatory `meta/*` check + uncached read-back verification, Buckshot Roulette & Slime Rancher `F_NOCACHE` Pass-2 SD read-back SHA-256 verification, automatic macOS `._*` / `.DS_Store` scrubbing, and Wii U Common Key (`otp.bin` / `keys.txt`) auto-discovery.
 
 ---
 
@@ -45,29 +54,29 @@ Each game has its own dedicated lightweight desktop GUI (**macOS Apple Silicon `
 
 Prebuilt desktop installers (`.dmg`, `.exe`, `.AppImage`, `.deb`), standalone CLI binaries, and `SHA256SUMS.txt` are published on:
 
-- **GitHub Releases (`v1.5.2`):** [https://github.com/Nikita56792/parhelio-builders/releases/tag/v1.5.2](https://github.com/Nikita56792/parhelio-builders/releases/tag/v1.5.2)
+- **GitHub Releases (`v1.5.3`):** [https://github.com/Nikita56792/parhelio-builders/releases/tag/v1.5.3](https://github.com/Nikita56792/parhelio-builders/releases/tag/v1.5.3)
 - **Official mirrors & guides:** [https://parhelio.ru](https://parhelio.ru) · [https://global.parhelio.ru](https://global.parhelio.ru)
 
-### Verified `v1.5.2` Standalone GUI Installers (`SHA-256`)
+### Verified `v1.5.3` Standalone GUI Installers (`SHA-256`)
 
 | Builder | Platform | File | Size | SHA-256 |
 | :--- | :--- | :--- | :--- | :--- |
-| **ACNH Wii U Builder** | macOS (`arm64`) | `ACNH-WiiU-Builder-1.5.2-macos-arm64.dmg` | `6.21 MiB` (`6,506,773 B`) | `1702bc9e1a91a7d7df3b620d911a3e8554ed07ffec1d0f6ad3ce38b89d048e00` |
-| **ACNH Wii U Builder** | Windows (`x64`) | `ACNH-WiiU-Builder-1.5.2-windows-x64.exe` | `5.03 MiB` (`5,277,357 B`) | `9d9d68f678570ff49cdc612357e74e2b12f091300359b2b9b5279ec2dbb6078c` |
-| **ACNH Wii U Builder** | Linux (`.AppImage`) | `ACNH-WiiU-Builder-1.5.2-linux-x64.AppImage` | `81.44 MiB` (`85,400,056 B`) | `8fa08c444ab910ad3f1ed5e4883ab516a97fd1bbb5285a2b7bfb864904d636b5` |
-| **ACNH Wii U Builder** | Linux (`.deb`) | `ACNH-WiiU-Builder-1.5.2-linux-x64.deb` | `6.98 MiB` (`7,317,138 B`) | `f226071a756691ea4c0cc84d24fcd8b79ee9fb1d3d253c1301541a70a466e259` |
-| **Minecraft Wii U Builder** | macOS (`arm64`) | `Minecraft-WiiU-Builder-1.5.2-macos-arm64.dmg` | `6.24 MiB` (`6,540,592 B`) | `71cb4896aa745aa4d597ff12441fd4a6bf3b2886f1b1f60a6ef8ffe085394757` |
-| **Minecraft Wii U Builder** | Windows (`x64`) | `Minecraft-WiiU-Builder-1.5.2-windows-x64.exe` | `5.03 MiB` (`5,279,303 B`) | `fd87dfb55ede8e6c0af758fa2d58b5c9af5261d232bbe027085d2d29d5f44bd8` |
-| **Minecraft Wii U Builder** | Linux (`.AppImage`) | `Minecraft-WiiU-Builder-1.5.2-linux-x64.AppImage` | `81.44 MiB` (`85,400,056 B`) | `19042204cf60cdf7a87e7f155dc1f16931f6e73cd7fd29a38136737c65fb8f0e` |
-| **Minecraft Wii U Builder** | Linux (`.deb`) | `Minecraft-WiiU-Builder-1.5.2-linux-x64.deb` | `6.98 MiB` (`7,319,764 B`) | `506fb8da9df9d069d007a898339f90fc4de624c71a938831bbdfd5761efc3f3b` |
-| **Buckshot Roulette Wii U Builder** | macOS (`arm64`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-macos-arm64.dmg` | `6.24 MiB` (`6,540,625 B`) | `9f29a6e840e843fa4e054483b7f0aa938679833e53a157fc7e8a3ea712131b01` |
-| **Buckshot Roulette Wii U Builder** | Windows (`x64`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-windows-x64.exe` | `5.04 MiB` (`5,280,984 B`) | `4a84898407c4cbb94fa4ae9db830c053228ee3496a3d2d156849498fcc195b72` |
-| **Buckshot Roulette Wii U Builder** | Linux (`.AppImage`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-linux-x64.AppImage` | `81.44 MiB` (`85,400,056 B`) | `a1c69a9341749ebd92a3c7f2c5e732cad326fdb593a4dd139c31b4555052644b` |
-| **Buckshot Roulette Wii U Builder** | Linux (`.deb`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-linux-x64.deb` | `6.98 MiB` (`7,319,734 B`) | `a9ea11ef98fab7c588c5049e566e38adb3fe0f8e3e563f77cbd47f0970453e07` |
-| **Slime Rancher Wii U Builder** | macOS (`arm64`) | `Slime-Rancher-WiiU-Builder-1.5.2-macos-arm64.dmg` | `6.24 MiB` (`6,540,708 B`) | `b8ab2e57f6d6997542b5254c4f6b54221bd9aea1f97e79659feecb4c3af1a666` |
-| **Slime Rancher Wii U Builder** | Windows (`x64`) | `Slime-Rancher-WiiU-Builder-1.5.2-windows-x64.exe` | `5.03 MiB` (`5,278,937 B`) | `b5c49cd5f073bc922cbffdb5762284c69598e776c503b68033b652ae4fd9d98c` |
-| **Slime Rancher Wii U Builder** | Linux (`.AppImage`) | `Slime-Rancher-WiiU-Builder-1.5.2-linux-x64.AppImage` | `81.44 MiB` (`85,400,056 B`) | `f6b70a2c9f274a63514afa10e151eadce44fe8e8372df41431cd876ae10dd1d0` |
-| **Slime Rancher Wii U Builder** | Linux (`.deb`) | `Slime-Rancher-WiiU-Builder-1.5.2-linux-x64.deb` | `6.98 MiB` (`7,319,786 B`) | `a356266725896fe04d4f838b4472a150fedd0a6a2de327d756be69ce715d7a5b` |
+| **ACNH Wii U Builder** | macOS (`arm64`) | `ACNH-WiiU-Builder-1.5.3-macos-arm64.dmg` | `6.21 MiB` (`6,506,645 B`) | `ecfca0c0e872bc4734d36a0ed70dcd6ecd2d5a9354ee9628aee35cb1c68dda1d` |
+| **ACNH Wii U Builder** | Windows (`x64`) | `ACNH-WiiU-Builder-1.5.3-windows-x64.exe` | `5.03 MiB` (`5,276,320 B`) | `40383493adfc65fe942fadcccc68d7135fc0cf88027ac1c890312838048953f7` |
+| **ACNH Wii U Builder** | Linux (`.AppImage`) | `ACNH-WiiU-Builder-1.5.3-linux-x64.AppImage` | `81.44 MiB` (`85,395,960 B`) | `87304501856cd4bb83555228c3ec64466b69fa912ab3d8f507b1e135c4dfb84e` |
+| **ACNH Wii U Builder** | Linux (`.deb`) | `ACNH-WiiU-Builder-1.5.3-linux-x64.deb` | `6.98 MiB` (`7,319,456 B`) | `7ebe6f18c671a86c705169e5a6526efd25aac7b666fdbf0ec131aac1970577d5` |
+| **Minecraft Wii U Builder** | macOS (`arm64`) | `Minecraft-WiiU-Builder-1.5.3-macos-arm64.dmg` | `6.21 MiB` (`6,509,016 B`) | `4b401224bd73a8ba3e0d547fd7d0ab4033cc94444a63f23e9dc3624d8392a138` |
+| **Minecraft Wii U Builder** | Windows (`x64`) | `Minecraft-WiiU-Builder-1.5.3-windows-x64.exe` | `5.03 MiB` (`5,277,552 B`) | `588c2a6ea6352d8cbcd776b409c61271aaf178f5ed57a7fb587be171cf457871` |
+| **Minecraft Wii U Builder** | Linux (`.AppImage`) | `Minecraft-WiiU-Builder-1.5.3-linux-x64.AppImage` | `81.44 MiB` (`85,400,056 B`) | `98efbc25273189f5a08803ab0c7622e772abf49c2f42fe79ce68260e6542931b` |
+| **Minecraft Wii U Builder** | Linux (`.deb`) | `Minecraft-WiiU-Builder-1.5.3-linux-x64.deb` | `6.98 MiB` (`7,322,170 B`) | `9b2ec8bd4c8554f7c95c4a353fa2e021eaa8c056199daa1cc5067639d6e62082` |
+| **Buckshot Roulette Wii U Builder** | macOS (`arm64`) | `Buckshot-Roulette-WiiU-Builder-1.5.3-macos-arm64.dmg` | `6.21 MiB` (`6,508,869 B`) | `13fad2d7dfece31d15ce33d072d560b53c3ebeff42e5be2972b0c28e34e6aa7d` |
+| **Buckshot Roulette Wii U Builder** | Windows (`x64`) | `Buckshot-Roulette-WiiU-Builder-1.5.3-windows-x64.exe` | `5.03 MiB` (`5,276,932 B`) | `e675882fd1938a6fdb56be7ad6e80ad0142bab0f9f46684006109c7664b17c3b` |
+| **Buckshot Roulette Wii U Builder** | Linux (`.AppImage`) | `Buckshot-Roulette-WiiU-Builder-1.5.3-linux-x64.AppImage` | `81.44 MiB` (`85,400,056 B`) | `105bc280b5683219beb33c45181454143e5e5064a40ea225032e0a24b15bc85f` |
+| **Buckshot Roulette Wii U Builder** | Linux (`.deb`) | `Buckshot-Roulette-WiiU-Builder-1.5.3-linux-x64.deb` | `6.98 MiB` (`7,322,000 B`) | `311a5860bfe86c815b08ff5e3b377d257dd705bb80ad56a4695b5b12e02107e2` |
+| **Slime Rancher Wii U Builder** | macOS (`arm64`) | `Slime-Rancher-WiiU-Builder-1.5.3-macos-arm64.dmg` | `6.21 MiB` (`6,509,026 B`) | `d12f170dffffda28890c2e210d36deec8ff861f1f3b48bd7195df97b02ad6714` |
+| **Slime Rancher Wii U Builder** | Windows (`x64`) | `Slime-Rancher-WiiU-Builder-1.5.3-windows-x64.exe` | `5.03 MiB` (`5,276,466 B`) | `d81f61b54444b75fc0dec8b69caea199b732b3f79f0cf74c357d1cfcc531ad2c` |
+| **Slime Rancher Wii U Builder** | Linux (`.AppImage`) | `Slime-Rancher-WiiU-Builder-1.5.3-linux-x64.AppImage` | `81.44 MiB` (`85,400,056 B`) | `67c5a3b744429ffb0338fc8c1469c4af491efc629c123a77f9499337e3ef0bab` |
+| **Slime Rancher Wii U Builder** | Linux (`.deb`) | `Slime-Rancher-WiiU-Builder-1.5.3-linux-x64.deb` | `6.98 MiB` (`7,322,204 B`) | `47a49da26366a8c679099c9f4d6bc6bb686538d651bae6d2fe29b6ef459e20d1` |
 
 > **Want all four builders in one app?** Download **[Parhelio Launcher](https://github.com/Nikita56792/parhelio-launcher)** instead.
 
