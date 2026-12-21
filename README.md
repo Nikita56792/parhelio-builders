@@ -48,26 +48,26 @@ Prebuilt desktop installers (`.dmg`, `.exe`, `.AppImage`, `.deb`), standalone CL
 - **GitHub Releases (`v1.5.2`):** [https://github.com/Nikita56792/parhelio-builders/releases/tag/v1.5.2](https://github.com/Nikita56792/parhelio-builders/releases/tag/v1.5.2)
 - **Official mirrors & guides:** [https://parhelio.ru](https://parhelio.ru) · [https://global.parhelio.ru](https://global.parhelio.ru)
 
-### `v1.5.2` Standalone GUI Installers (`SHA-256`)
+### Verified `v1.5.2` Standalone GUI Installers (`SHA-256`)
 
 | Builder | Platform | File | Size | SHA-256 |
 | :--- | :--- | :--- | :--- | :--- |
-| **ACNH Wii U Builder** | macOS (`arm64`) | `ACNH-WiiU-Builder-1.5.2-macos-arm64.dmg` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **ACNH Wii U Builder** | Windows (`x64`) | `ACNH-WiiU-Builder-1.5.2-windows-x64.exe` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **ACNH Wii U Builder** | Linux (`.AppImage`) | `ACNH-WiiU-Builder-1.5.2-linux-x64.AppImage` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **ACNH Wii U Builder** | Linux (`.deb`) | `ACNH-WiiU-Builder-1.5.2-linux-x64.deb` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Minecraft Wii U Builder** | macOS (`arm64`) | `Minecraft-WiiU-Builder-1.5.2-macos-arm64.dmg` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Minecraft Wii U Builder** | Windows (`x64`) | `Minecraft-WiiU-Builder-1.5.2-windows-x64.exe` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Minecraft Wii U Builder** | Linux (`.AppImage`) | `Minecraft-WiiU-Builder-1.5.2-linux-x64.AppImage` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Minecraft Wii U Builder** | Linux (`.deb`) | `Minecraft-WiiU-Builder-1.5.2-linux-x64.deb` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Buckshot Roulette Wii U Builder** | macOS (`arm64`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-macos-arm64.dmg` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Buckshot Roulette Wii U Builder** | Windows (`x64`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-windows-x64.exe` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Buckshot Roulette Wii U Builder** | Linux (`.AppImage`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-linux-x64.AppImage` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Buckshot Roulette Wii U Builder** | Linux (`.deb`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-linux-x64.deb` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Slime Rancher Wii U Builder** | macOS (`arm64`) | `Slime-Rancher-WiiU-Builder-1.5.2-macos-arm64.dmg` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Slime Rancher Wii U Builder** | Windows (`x64`) | `Slime-Rancher-WiiU-Builder-1.5.2-windows-x64.exe` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Slime Rancher Wii U Builder** | Linux (`.AppImage`) | `Slime-Rancher-WiiU-Builder-1.5.2-linux-x64.AppImage` | Pending CI build | Published in `SHA256SUMS.txt` |
-| **Slime Rancher Wii U Builder** | Linux (`.deb`) | `Slime-Rancher-WiiU-Builder-1.5.2-linux-x64.deb` | Pending CI build | Published in `SHA256SUMS.txt` |
+| **ACNH Wii U Builder** | macOS (`arm64`) | `ACNH-WiiU-Builder-1.5.2-macos-arm64.dmg` | `6.21 MiB` (`6,506,773 B`) | `1702bc9e1a91a7d7df3b620d911a3e8554ed07ffec1d0f6ad3ce38b89d048e00` |
+| **ACNH Wii U Builder** | Windows (`x64`) | `ACNH-WiiU-Builder-1.5.2-windows-x64.exe` | `5.03 MiB` (`5,277,357 B`) | `9d9d68f678570ff49cdc612357e74e2b12f091300359b2b9b5279ec2dbb6078c` |
+| **ACNH Wii U Builder** | Linux (`.AppImage`) | `ACNH-WiiU-Builder-1.5.2-linux-x64.AppImage` | `81.44 MiB` (`85,400,056 B`) | `8fa08c444ab910ad3f1ed5e4883ab516a97fd1bbb5285a2b7bfb864904d636b5` |
+| **ACNH Wii U Builder** | Linux (`.deb`) | `ACNH-WiiU-Builder-1.5.2-linux-x64.deb` | `6.98 MiB` (`7,317,138 B`) | `f226071a756691ea4c0cc84d24fcd8b79ee9fb1d3d253c1301541a70a466e259` |
+| **Minecraft Wii U Builder** | macOS (`arm64`) | `Minecraft-WiiU-Builder-1.5.2-macos-arm64.dmg` | `6.24 MiB` (`6,540,592 B`) | `71cb4896aa745aa4d597ff12441fd4a6bf3b2886f1b1f60a6ef8ffe085394757` |
+| **Minecraft Wii U Builder** | Windows (`x64`) | `Minecraft-WiiU-Builder-1.5.2-windows-x64.exe` | `5.03 MiB` (`5,279,303 B`) | `fd87dfb55ede8e6c0af758fa2d58b5c9af5261d232bbe027085d2d29d5f44bd8` |
+| **Minecraft Wii U Builder** | Linux (`.AppImage`) | `Minecraft-WiiU-Builder-1.5.2-linux-x64.AppImage` | `81.44 MiB` (`85,400,056 B`) | `19042204cf60cdf7a87e7f155dc1f16931f6e73cd7fd29a38136737c65fb8f0e` |
+| **Minecraft Wii U Builder** | Linux (`.deb`) | `Minecraft-WiiU-Builder-1.5.2-linux-x64.deb` | `6.98 MiB` (`7,319,764 B`) | `506fb8da9df9d069d007a898339f90fc4de624c71a938831bbdfd5761efc3f3b` |
+| **Buckshot Roulette Wii U Builder** | macOS (`arm64`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-macos-arm64.dmg` | `6.24 MiB` (`6,540,625 B`) | `9f29a6e840e843fa4e054483b7f0aa938679833e53a157fc7e8a3ea712131b01` |
+| **Buckshot Roulette Wii U Builder** | Windows (`x64`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-windows-x64.exe` | `5.04 MiB` (`5,280,984 B`) | `4a84898407c4cbb94fa4ae9db830c053228ee3496a3d2d156849498fcc195b72` |
+| **Buckshot Roulette Wii U Builder** | Linux (`.AppImage`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-linux-x64.AppImage` | `81.44 MiB` (`85,400,056 B`) | `a1c69a9341749ebd92a3c7f2c5e732cad326fdb593a4dd139c31b4555052644b` |
+| **Buckshot Roulette Wii U Builder** | Linux (`.deb`) | `Buckshot-Roulette-WiiU-Builder-1.5.2-linux-x64.deb` | `6.98 MiB` (`7,319,734 B`) | `a9ea11ef98fab7c588c5049e566e38adb3fe0f8e3e563f77cbd47f0970453e07` |
+| **Slime Rancher Wii U Builder** | macOS (`arm64`) | `Slime-Rancher-WiiU-Builder-1.5.2-macos-arm64.dmg` | `6.24 MiB` (`6,540,708 B`) | `b8ab2e57f6d6997542b5254c4f6b54221bd9aea1f97e79659feecb4c3af1a666` |
+| **Slime Rancher Wii U Builder** | Windows (`x64`) | `Slime-Rancher-WiiU-Builder-1.5.2-windows-x64.exe` | `5.03 MiB` (`5,278,937 B`) | `b5c49cd5f073bc922cbffdb5762284c69598e776c503b68033b652ae4fd9d98c` |
+| **Slime Rancher Wii U Builder** | Linux (`.AppImage`) | `Slime-Rancher-WiiU-Builder-1.5.2-linux-x64.AppImage` | `81.44 MiB` (`85,400,056 B`) | `f6b70a2c9f274a63514afa10e151eadce44fe8e8372df41431cd876ae10dd1d0` |
+| **Slime Rancher Wii U Builder** | Linux (`.deb`) | `Slime-Rancher-WiiU-Builder-1.5.2-linux-x64.deb` | `6.98 MiB` (`7,319,786 B`) | `a356266725896fe04d4f838b4472a150fedd0a6a2de327d756be69ce715d7a5b` |
 
 > **Want all four builders in one app?** Download **[Parhelio Launcher](https://github.com/Nikita56792/parhelio-launcher)** instead.
 
