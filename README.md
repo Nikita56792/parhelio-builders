@@ -20,7 +20,7 @@ Each game has its own dedicated lightweight desktop GUI (**macOS Apple Silicon `
 | **Slime Rancher Wii U Builder** | `Slime-Rancher-WiiU-Builder` | `parhelio-slime-builder` | Legal PC copy (Steam / GOG Inno Setup `.exe` / Epic — game folder, macOS `.app`, `.zip`, `.7z`) | WUP Installer folder or unpacked folder | **No** | [slime-rancher-wiiu-port](https://github.com/Nikita56792/slime-rancher-wiiu-port) · [Gameplay](https://www.youtube.com/watch?v=jZNtVjceTlU) |
 
 ### 1. ACNH Wii U Builder (`ACNH-WiiU-Builder` / `acnh-wiiu-builder`)
-- Builds **Animal Crossing: New Horizons** (`Wave W.10.5-safe-nolog`) locally from your own legal Nintendo Switch v1.0.0 dump (`NSP`, `XCI`, `NSZ`, `XCZ`, `NCA`, extracted folder, `.zip`, or `.7z`) into an installable **WUP** package or **unpacked** folder (`code/`, `content/`, `meta/`).
+- Builds **Animal Crossing: New Horizons** (`Wave W.10.5`) locally from your own legal Nintendo Switch v1.0.0 dump (`NSP`, `XCI`, `NSZ`, `XCZ`, `NCA`, extracted folder, `.zip`, or `.7z`) into an installable **WUP** package or **unpacked** folder (`code/`, `content/`, `meta/`).
 - Supports fast `update-runtime` refreshes (~10 seconds) once the game build cache is populated, plus automatic removable Wii U SD card detection and safe eject.
 - **Port repository:** [https://github.com/Nikita56792/acnh-wiiu-recomp](https://github.com/Nikita56792/acnh-wiiu-recomp) · **Gameplay video:** [YouTube](https://www.youtube.com/watch?v=qVywyFRl4sI)
 
